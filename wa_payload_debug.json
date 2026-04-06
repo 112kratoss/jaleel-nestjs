@@ -1,0 +1,35 @@
+{
+  "to": "+918590836052",
+  "type": "interactive",
+  "interactive": {
+    "type": "button",
+    "body": {
+      "text": "📋 *Order (Customer 1243) — 1 items:*\n✓ Apple Red Kg - 2 KG"
+    },
+    "action": {
+      "buttons": [
+        {
+          "type": "reply",
+          "reply": {
+            "id": "confirm",
+            "title": "Confirm"
+          }
+        },
+        {
+          "type": "reply",
+          "reply": {
+            "id": "cancel",
+            "title": "Cancel"
+          }
+        },
+        {
+          "type": "reply",
+          "reply": {
+            "id": "add_more",
+            "title": "Add more"
+          }
+        }
+      ]
+    }
+  }
+}
